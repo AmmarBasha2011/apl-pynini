@@ -1,0 +1,20 @@
+{
+  "name": "pynini",
+  "package": "pynini",
+  "version": "1.0.0",
+  "title": "مكتبة pynini — مكتبة pynini للغة APL للغة APL",
+  "description": "مكتبة pynini للغة APL. كلمات عربية للغة APL تلف حزمة pynini.",
+  "entry": "pynini_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynini"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynini"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynini"
+}
